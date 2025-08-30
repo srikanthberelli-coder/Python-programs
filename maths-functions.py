@@ -1,0 +1,14 @@
+x=3.1
+result=round(x)
+print(result)
+y=-3
+r=abs(y)
+print(r)
+k=4
+j=3
+z=pow(k,j)
+print(z)
+t=max(k,j)
+print(t)
+d=min(k,j)
+print(d)
